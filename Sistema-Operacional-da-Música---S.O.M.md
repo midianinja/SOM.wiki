@@ -40,8 +40,8 @@ Público em geral
 Os desafios serão:
 
 ## Requisitos
-Ferramenta centralizadora de usuários
-Acessibilidade 
+* Ferramenta centralizadora de usuários
+* Acessibilidade 
 
 ## Público-alvo
 
@@ -99,20 +99,20 @@ Como Público eu gostaria de ter acesso a  vantagens exclusivas, promoções, pa
 
 # SERVIÇOS PARA USUÁRIOS / FUNCIONALIDADES 
 
-Login/cadastro
-Perfil 
-Mapa
-Ferramentas de gestão de tour, booking, analytics
-Networking
-Oportunidades
-Agenda 
-Fóruns 
-Classificados
-Blog 
-Loja 
-Cursos On-line 
-Anúncios 
-Financiamento colaborativo
+* Login/cadastro
+* Perfil 
+* Mapa
+* Ferramentas de gestão de tour, booking, analytics
+* Networking
+* Oportunidades
+* Agenda 
+* Fóruns 
+* Classificados
+* Blog 
+* Loja 
+* Cursos On-line 
+* Anúncios 
+* Financiamento colaborativo
 
 # OPORTUNIDADES
 

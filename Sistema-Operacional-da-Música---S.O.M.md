@@ -116,8 +116,8 @@ Como Público eu gostaria de ter acesso a  vantagens exclusivas, promoções, pa
 
 # OPORTUNIDADES
 
-Público: Hospeda Cultura e Carona Solidaria
+* Público: Hospeda Cultura e Carona Solidaria
 
-Artista e Produtor: Shows, tours, eventos e contratação de profissionais/serviços, hospeda cultura e carona solidária, entre outros
+* Artista e Produtor: Shows, tours, eventos e contratação de profissionais/serviços, hospeda cultura e carona solidária, entre outros
 
-Profissionais e Serviços: Oportunidades abertas pelos produtores
+* Profissionais e Serviços: Oportunidades abertas pelos produtores

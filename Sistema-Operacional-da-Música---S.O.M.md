@@ -20,20 +20,20 @@ O TNB funciona através do cadastramento de pessoas atuantes na cultura. O foco 
 
 # OBJETIVOS
 
-Lançar uma nova plataforma web com carácter de rede social e integradora de serviços para a cadeia produtiva da música;
-Oferecer novas oportunidades paras as bandas, produtores, organizadores, djs, gestores de casas de shows, organizadores de festivais e eventos de música, ampliando o escopo de perfil e o alcance  de usuários do S.O.M;
-Estímulo e fortalecimento da circulação da música independente do país e, sequencialmente, América Latina e mundo;
-Prover um serviço de cartão de visita digital as bandas do país;
-Manter vivo o acervo digital do TNB; 
-Criar um projeto em software livre; 
-Criar uma solução tecnológica que colabore com mais circulação, mais economia, mais felicidade.
+* Lançar uma nova plataforma web com carácter de rede social e integradora de serviços para a cadeia produtiva da música;
+* Oferecer novas oportunidades paras as bandas, produtores, organizadores, djs, gestores de casas de shows, organizadores de festivais e eventos de música, ampliando o escopo de perfil e o alcance  de usuários do S.O.M;
+* Estímulo e fortalecimento da circulação da música independente do país e, sequencialmente, América Latina e mundo;
+* Prover um serviço de cartão de visita digital as bandas do país;
+* Manter vivo o acervo digital do TNB; 
+* Criar um projeto em software livre; 
+* Criar uma solução tecnológica que colabore com mais circulação, mais economia, mais felicidade.
 
 # PÚBLICO ALVO
 
-Produto: de artistas, agentes, bookers, casas de shows, festivais, eventos, entre outros
-Artistas (bandas, cantores, djs, entre outros)
-Profissionais e Serviços: técnicos, comunicação, logística e estrutura
-Público em geral
+* Produto: de artistas, agentes, bookers, casas de shows, festivais, eventos, entre outros
+* Artistas (bandas, cantores, djs, entre outros)
+* Profissionais e Serviços: técnicos, comunicação, logística e estrutura
+* Público em geral
 
 # DESAFIOS 
  
@@ -49,53 +49,53 @@ Foco no público de pessoas já engajadas
 
 ### Estórias do usuário
 
-Como Artista, Produtor e Público eu gostaria de cadastrar meu perfil para poder me identificar
-Como Artista ou Produtor eu gostaria de personalizar meu perfil para poder compartilhar informações do meu trabalho
-Como Artista ou Produtor eu gostaria de ter um ambiente que integre as redes sociais 
-Como Artista gostaria de acessar oportunidades e serviços
-Como Produtor gostaria de abrir oportunidades para artistas e fazer curadorias
-Como Artista, Produtor e Público eu gostaria de acessar uma agenda de eventos de música da cena independente 
-Como Artista eu gostaria de visualizar rotas, locais de hospedagem, custos e informações das cidades 
-Como Artista, Produtor ou público eu gostaria de acessar conteúdos sobre a cena da música e sobre formação técnica, tutoriais
-Como público eu gostaria de receber promoções e produtos exclusivos para compra
-Como Gestor da plataforma eu gostaria de acessar informações, indicadores e extrair relatórios rápidos
+* Como Artista, Produtor e Público eu gostaria de cadastrar meu perfil para poder me identificar
+* Como Artista ou Produtor eu gostaria de personalizar meu perfil para poder compartilhar informações do meu trabalho
+* Como Artista ou Produtor eu gostaria de ter um ambiente que integre as redes sociais 
+* Como Artista gostaria de acessar oportunidades e serviços
+* Como Produtor gostaria de abrir oportunidades para artistas e fazer curadorias
+* Como Artista, Produtor e Público eu gostaria de acessar uma agenda de eventos de música da cena independente 
+* Como Artista eu gostaria de visualizar rotas, locais de hospedagem, custos e informações das cidades 
+* Como Artista, Produtor ou público eu gostaria de acessar conteúdos sobre a cena da música e sobre formação técnica, tutoriais
+* Como público eu gostaria de receber promoções e produtos exclusivos para compra
+* Como Gestor da plataforma eu gostaria de acessar informações, indicadores e extrair relatórios rápidos
 
 Ou Resumo de Jornadas:
 
 ### 1. Produtor:
-Como Produtor eu gostaria de ter mais recursos para viabilizar artistas em meus eventos
-Como Produtor eu gostaria de personalizar meu perfil para poder compartilhar informações do meu trabalho
-Como produtor eu gostaria de criar oportunidades de eventos e shows, adequados as minhas condições
-Como produtor eu gostaria de negociar e avaliar as opções de artistas inscritos em minhas oportunidades
-Como produtor eu gostaria de planejamento para fechar as negociações e cumprir prazos
-Como Produtor eu gostaria de garantias para preparar a logística
-Como Produtor gostaria de me relacionar com o publico, vender ingressos, merchandises etc
-Como Produtor eu gostaria de coletar dados e estatisticas para fazer o balanço
-Como Produtor eu gostaria de atualizar meu portifólio (pagina) e avalizar a experiência
+* Como Produtor eu gostaria de ter mais recursos para viabilizar artistas em meus eventos
+* Como Produtor eu gostaria de personalizar meu perfil para poder compartilhar informações do meu trabalho
+* Como produtor eu gostaria de criar oportunidades de eventos e shows, adequados as minhas condições
+* Como produtor eu gostaria de negociar e avaliar as opções de artistas inscritos em minhas oportunidades
+* Como produtor eu gostaria de planejamento para fechar as negociações e cumprir prazos
+* Como Produtor eu gostaria de garantias para preparar a logística
+* Como Produtor gostaria de me relacionar com o publico, vender ingressos, merchandises etc
+* Como Produtor eu gostaria de coletar dados e estatisticas para fazer o balanço
+* Como Produtor eu gostaria de atualizar meu portifólio (pagina) e avalizar a experiência
  
 ### 2. Artista:
-Como Artista eu gostaria de cadastrar meu perfil para poder me identificar
-Como artistas eu gostaria de alimentar meu perfil com migração de minhas outras contas em outras plataformas
-Como Artista eu Gostaria de Alimentar meu perfil com dados, fotos, videos, links, mapa de palco, rider tecnico,
-Como Artista eu gostaria de oportunidades para se apresentar
-Como artista eu gostaria de estabelecer relacionamento com contratantes, festivais, casas de shows
-Como artista eu gostaria de me inscrever em Oportunidades
-Como Artista eu gostaria de avaliar e negociar possibilidades de shows
-Como artista eu gostaria de planejamento para concluir as negociações e cumprir prazos
-Como artista eu gostaria de ajuda para relacionar com publico, vender meus produtos, etc
-Como Artista eu gostaria de avaliar a experiência
-Como Artista eu gostaria de atualizar meu portfólio e me profissionalizar mais
- 
+* Como Artista eu gostaria de cadastrar meu perfil para poder me identificar
+* Como artistas eu gostaria de alimentar meu perfil com migração de minhas outras contas em outras plataformas
+* Como Artista eu Gostaria de Alimentar meu perfil com dados, fotos, videos, links, mapa de palco, rider tecnico,
+* Como Artista eu gostaria de oportunidades para se apresentar
+* Como artista eu gostaria de estabelecer relacionamento com contratantes, festivais, casas de shows
+* Como artista eu gostaria de me inscrever em Oportunidades
+* Como Artista eu gostaria de avaliar e negociar possibilidades de shows
+* Como artista eu gostaria de planejamento para concluir as negociações e cumprir prazos
+* Como artista eu gostaria de ajuda para relacionar com publico, vender meus produtos, etc
+* Como Artista eu gostaria de avaliar a experiência
+* Como Artista eu gostaria de atualizar meu portfólio e me profissionalizar mais
+
 ### 3. Público:
-Como Público eu gostaria de um lugar para consumir conteúdo musical (vídeos, músicas, shows, matérias)  Interagir com artistas seguir, dialogar
-Como Público eu gostaria de me logar pra acessar esta plataforma
-Com Público eu gostaria de Criar e alimentar meu perfil
-Como Público eu gostaria de ouvir músicas, assistir vídeos, ler materias
-Como Público eu gostaria de me relacionar, comprar ingressos, produtos, saber mais sobre esta rede
-Como Público eu gostaria ir em shows, chegar, me hospedar, comer
-Como Público eu gostaria de  garantias e segurança para me aventurar
-Como Público eu gostaria de avaliar a experiência
-Como Público eu gostaria de ter acesso a  vantagens exclusivas, promoções, participar de um clube de vantagens
+* Como Público eu gostaria de um lugar para consumir conteúdo musical (vídeos, músicas, shows, matérias)  Interagir com artistas seguir, dialogar
+* Como Público eu gostaria de me logar pra acessar esta plataforma
+* Com Público eu gostaria de Criar e alimentar meu perfil
+* Como Público eu gostaria de ouvir músicas, assistir vídeos, ler materias
+* Como Público eu gostaria de me relacionar, comprar ingressos, produtos, saber mais sobre esta rede
+* Como Público eu gostaria ir em shows, chegar, me hospedar, comer
+* Como Público eu gostaria de  garantias e segurança para me aventurar
+* Como Público eu gostaria de avaliar a experiência
+* Como Público eu gostaria de ter acesso a  vantagens exclusivas, promoções, participar de um clube de vantagens
 
 # SERVIÇOS PARA USUÁRIOS / FUNCIONALIDADES 
 
